@@ -1,18 +1,20 @@
 # Popularity-of-Online-News-RStudio
-Extended an existing study on the popularity of Mashable news articles using multiclass prediction
+Extended an existing study on Mashable news articles by using multiclass classification (low, medium, high) rather than only low and high levels to predict online virality
 
-Overview:
+## Overview:
 
 
-Group Members:
+## Group Members:
 Isa Arend, Tommy Delta, Jasmine Dickerson, Liz Dupree
 
-Features
-Cleaning large dataset to remove irrelevant variables
-Data sampling
-Lasso regression
-Random forest
-BART
-Accuracy and AUC
+## Features:
+- Cleaning large dataset
+- Data sampling
+- Lasso regression
+- Random forest
+- BART
+- Accuracy and AUC
 
-How to Run
+## How to Run:
+- Download the RStudio file
+- Open in RStudio
