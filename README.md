@@ -24,7 +24,7 @@ Two separate analytical workflows are included. The data cleaning and LASSO regr
 - Created a 5,000-row sample of the original dataset for analysis
 - Implemented LASSO regression using the glmnet package for regularization and variable selection
 - Interpreted selected variables to identify relevant predictors of online news popularity.
-  
+
 ## 2. Three-Class Random Forest Classification
 - Used the full dataset rather than the sampled subset
 - Developed a three-category classification model (Low, Medium, High popularity)
@@ -33,6 +33,6 @@ Two separate analytical workflows are included. The data cleaning and LASSO regr
 
 
 # Reference List: 
-Fernandes, K., Vinagre, J., & Cortez, P. (2015). Predicting the popularity of online news based on social media metrics. Proceedings of the 17th International Conference on Informational Fusion. IEEE.
+[Fernandes, K., Vinagre, J., & Cortez, P. (2015). Predicting the popularity of online news based on social media metrics. Proceedings of the 17th International Conference on Informational Fusion. IEEE.](https://archive.ics.uci.edu/dataset/332/online+news+popularity)
 
 ChatGPT was used to help debug R code, clean the extensive data set, and clarify interpretations for methods used in class. 
