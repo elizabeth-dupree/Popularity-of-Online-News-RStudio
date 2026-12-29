@@ -30,3 +30,9 @@ Two separate analytical workflows are included. The data cleaning and LASSO regr
 - Developed a three-category classification model (Low, Medium, High popularity)
 - Evaluated classification performance
 - Compared findings against the original binary classification approach, where appropriate
+
+
+# Reference List: 
+Fernandes, K., Vinagre, J., & Cortez, P. (2015). Predicting the popularity of online news based on social media metrics. Proceedings of the 17th International Conference on Informational Fusion. IEEE.
+
+ChatGPT was used to help debug R code, clean the extensive data set, and clarify interpretations for methods used in class. 
